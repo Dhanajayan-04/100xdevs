@@ -4,7 +4,7 @@ This repository contains my **learning progress, practice work, assignments, and
 
 The course covers **frontend development, backend development, databases, authentication, and modern web technologies**.
 
-## 📚 Repository Structure
+## Repository Structure
 
 ```text
 100xdevs/
@@ -21,7 +21,7 @@ The course covers **frontend development, backend development, databases, authen
 └── week-10/
 ```
 
-## 🛠️ Technologies & Topics
+## Technologies & Topics
 
 * JavaScript
 * Node.js
@@ -37,7 +37,7 @@ The course covers **frontend development, backend development, databases, authen
 * Prisma
 * Git & GitHub
 
-## 📅 Weekly Progress
+## Weekly Progress
 
 | Week    | Focus                                 |
 | ------- | ------------------------------------- |
@@ -52,13 +52,13 @@ The course covers **frontend development, backend development, databases, authen
 | Week 9  | TypeScript                            |
 | Week 10 | Prisma & Database Concepts            |
 
-## 🎯 Goal
+## Goal
 
 To build a strong foundation in **full-stack web development** through consistent practice, assignments, and real-world projects.
 
 > This repository is continuously updated as I progress through the course here.
 
-## 👨‍💻 Author
+## Author
 
 **Dhanajayan G**
 
