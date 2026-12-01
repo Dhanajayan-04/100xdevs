@@ -1,4 +1,3 @@
-
 import "./ProfileComponent.css";
 
 function ProfileComponent(props) {
