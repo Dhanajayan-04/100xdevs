@@ -1,4 +1,4 @@
-let count = 30;
+let count = 35;
 
 setInterval(() => {
     console.log(count);
