@@ -98,7 +98,7 @@ app.delete('/todos/:id', function(req, res) {
   });
 });
 
-// for all other routes, return 404
+// for all other routes, returns 404
 app.use((req, res, next) => {
   res.status(404).send();
 });
