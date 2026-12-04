@@ -2,7 +2,7 @@
 
 This week focused on understanding **asynchronous JavaScript** and getting started with **Node.js**.
 
-## 📚 Topics Covered
+## Topics Covered
 
 ### 1. Async JavaScript
 
@@ -95,7 +95,7 @@ This helped me understand:
 
 ---
 
-## 🧪 Testing
+## Testing
 
 Jest was used to test the implementations and verify that the solutions work as expected.
 
@@ -118,7 +118,7 @@ The `tests` folders contain automated test cases for both the asynchronous JavaS
 
 ---
 
-## 🎯 Learning Outcomes
+## Learning Outcomes
 
 By the end of Week 2, I gained a better understanding of:
 
@@ -133,7 +133,7 @@ By the end of Week 2, I gained a better understanding of:
 
 ---
 
-## 🚀 Progress
+## Progress
 
 **Week 2 completed successfully.**
 
