@@ -1,4 +1,4 @@
-y# 100xDevs – Full Stack Development Journey
+# 100xDevs – Full Stack Development Journey
 
 This repository contains my **learning progress, practice work, assignments, and projects** from the 100xDevs on Full Stack Development course.
 
