@@ -1,4 +1,4 @@
-// solution for the business card assignments make it in react 
+// solution for the business card assignments make it in the react 
 
 export function BusinessCard(props) {
     return (
