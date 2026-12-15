@@ -24,7 +24,7 @@ const generateHTML = (element) => {
   return `<${type} ${attributes}>${props.innerText}</${type}>`;
 };
 
-// Step 3: Function to render HTML into the target element
+// Step 3: Function to render the HTML into the target element
 const customRender = (element, targetSelector) => {
   const html = generateHTML(element);
 
