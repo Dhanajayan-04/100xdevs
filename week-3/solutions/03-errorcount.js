@@ -19,7 +19,6 @@ app.get('/errorCount', function(req, res) {
   res.status(200).json({ errorCount });
 });
 
-
 // You have been given an express server which has a few endpoints.
 // Your task is to
 // 1. Ensure that if there is ever an exception, the end user sees a status code of 404
