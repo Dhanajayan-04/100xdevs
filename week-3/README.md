@@ -4,7 +4,7 @@ This week focused on learning the Express.js middlewares, JWT authentication, Mo
 
 ---
 
-📚 Topics Covered
+Topics Covered
 
 1. Express.js Middlewares
 
@@ -115,7 +115,7 @@ User → Login → JWT Token
 
 ---
 
-🧪 Testing
+Testing
 
 Jest was used to test the implementations and verify that the exercises work as expected.
 
@@ -125,7 +125,7 @@ npx jest
 
 ---
 
-🛠️ Technologies Used
+Technologies Used
 
 - JavaScript
 - Node.js
@@ -140,7 +140,7 @@ npx jest
 
 ---
 
-🎯 Learning Outcomes
+Learning Outcomes
 
 By the end of Week 3, I gained a better understanding of:
 
@@ -155,7 +155,7 @@ By the end of Week 3, I gained a better understanding of:
 
 ---
 
-🚀 Progress
+Progress
 
 Week 3 completed successfully.
 
