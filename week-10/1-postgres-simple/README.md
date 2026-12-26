@@ -11,7 +11,7 @@ and put it in config.ts
 
 ## Assignment
 You are supposed to write the `database` part of an full stack app. 
-Specifically, you need to fill the functions in 
+Specifically, you need to fill the functions in the
  - src/db/user.ts
  - src/db/todo.ts
 
